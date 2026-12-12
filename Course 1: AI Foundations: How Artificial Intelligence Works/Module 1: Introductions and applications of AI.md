@@ -1,5 +1,7 @@
 This module will go over...
 
+---
+
 Introducing AI:
 
 What Exactly is AI:
@@ -28,3 +30,6 @@ AI is a multidisciplariny skills
   
   Computer science & electical engineering
   Focus on how AI is to be implemente din software and hardware
+
+---
+
