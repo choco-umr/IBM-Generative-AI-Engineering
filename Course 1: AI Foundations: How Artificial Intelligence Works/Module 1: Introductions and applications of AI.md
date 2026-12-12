@@ -32,4 +32,15 @@ AI is a multidisciplariny skills
   Focus on how AI is to be implemente din software and hardware
 
 ---
+Artifical intellegnce vs Human Intellegence vs augmented intellegence
+
+  Human
+  Intellegnce without computers, ourselves as humans
+  
+  Augmented
+  When AI and humans work together
+
+  Strenght matrix
+  <img width="718" height="552" alt="image" src="https://github.com/user-attachments/assets/709a4092-be51-4018-9b9a-33ca2162ad2f" />
+
 
