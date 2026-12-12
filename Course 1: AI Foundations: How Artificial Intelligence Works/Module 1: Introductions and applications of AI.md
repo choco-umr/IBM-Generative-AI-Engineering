@@ -41,7 +41,9 @@ Artifical intellegnce vs Human Intellegence vs augmented intellegence
   When AI and humans work together
 
   Strenght matrix
-  <img width="691" height="522" alt="image" src="https://github.com/user-attachments/assets/ae2a621d-64cd-4f0b-b5ca-4050cdd4727c" />
+  Humans are able to process information on an emtional level whereas AI focuses on calculations. Humans also harness creativity whereas AI uses part of large data to mix in design, however AI is alot faster and alot more accurate at calulations and odesnt get bored for reptivite tasks.
+  <img width="457" height="468" alt="image" src="https://github.com/user-attachments/assets/06ae0f0a-44c4-410c-a047-050b488e6508" />
+
 
 
 
