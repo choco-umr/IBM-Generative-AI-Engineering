@@ -41,6 +41,7 @@ Artifical intellegnce vs Human Intellegence vs augmented intellegence
   When AI and humans work together
 
   Strenght matrix
-  <img width="718" height="552" alt="image" src="https://github.com/user-attachments/assets/709a4092-be51-4018-9b9a-33ca2162ad2f" />
+  <img width="691" height="522" alt="image" src="https://github.com/user-attachments/assets/ae2a621d-64cd-4f0b-b5ca-4050cdd4727c" />
+
 
 
