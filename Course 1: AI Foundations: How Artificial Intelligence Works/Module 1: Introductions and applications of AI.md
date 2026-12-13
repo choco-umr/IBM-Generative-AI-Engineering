@@ -52,6 +52,38 @@ Grade for Foundations and generative AI:
 83% due to not relaising that question 2 had more than one answer
 <img width="814" height="1046" alt="image" src="https://github.com/user-attachments/assets/47c279c2-8c09-499c-bae0-d791a9310da6" />
 
+---
+Different types of AI
+
+  Diagnostic/descriptive AI
+  ... TBD
+  
+  Preditive AI
+  As the name says, it predicts future events base don historical data for example, betting reulsts, market trends and investment opportunities (crypto)
+
+  Prescriptive AI
+  Going further than prediciton by explaining what actions cna be done to produice a certain outcome, for example, the best way to run for a shorter person, that fatest way to get from a to b and fraud prevention
+
+  Generative AI:
+  focuses on producing new various types of content, such as code, articles, images, and more
+
+  Cognitive AI:
+  ... TBD
+
+  Reactive AI
+
+  Limited memory AI
+
+  Theory of mind AI
+
+  Self-aware AI
+
+  Narrow AI
+
+  General AI
+
+  
+
 
 
 
