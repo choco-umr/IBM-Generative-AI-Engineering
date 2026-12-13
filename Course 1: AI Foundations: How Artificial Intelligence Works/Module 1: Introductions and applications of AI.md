@@ -44,6 +44,16 @@ Artifical intellegnce vs Human Intellegence vs augmented intellegence
   Humans are able to process information on an emtional level whereas AI focuses on calculations. Humans also harness creativity whereas AI uses part of large data to mix in design, however AI is alot faster and alot more accurate at calulations and odesnt get bored for reptivite tasks.
   <img width="457" height="468" alt="image" src="https://github.com/user-attachments/assets/06ae0f0a-44c4-410c-a047-050b488e6508" />
 
+---
+Foundations and generative AI
+Talking about gen AI's use cases across industries. For example in gaming gen AI can produce game worls and game physics, in writing gen AI can produce novel scenarios, in healthcare gen AI can create medicinal plans for patients
+
+Grade for Foundations and generative AI:
+83% due to not relaising that question 2 had more than one answer
+<img width="814" height="1046" alt="image" src="https://github.com/user-attachments/assets/47c279c2-8c09-499c-bae0-d791a9310da6" />
+
+
+
 
 
 
