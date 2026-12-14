@@ -86,8 +86,12 @@ traditonal AI vs generative AI
 
 Traditional AI (pre 1990s)
 Traditonal AI was not in the sense AI that can generate information it didn't create content. It classified, scored, predicted and recommended, it was more of a feedbacl loop system, where data (help in a repository) would be apsse dinto an analytics platform (the model) then into the applications. The decisions would be made in the analytics platform and passe dinot the applications. However this is not AI yet, to amke this AI we would need ot provide a feedback loop tot ell the analytics platfomr if decsison were correct or not in whihc it would refine itself autonomously
+<img width="575" height="345" alt="image" src="https://github.com/user-attachments/assets/9c635d08-ea22-4fa4-a6ab-dea45b2e7f96" />
 
 Generative AI (Today)
+Generative AI on the other hand uses Large language models trained of huge amounts of data for general human text output (costing billions) and then a company would take that mdoel and fintune and prompt it on its won intrnal data in whihc it would amke decisions for the application.
+<img width="372" height="723" alt="image" src="https://github.com/user-attachments/assets/e6e7b3ef-7fe3-4db2-b19b-16b2f41bdb39" />
+
 
 
 
