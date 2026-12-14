@@ -64,27 +64,30 @@ Different types of AI
   Prescriptive AI
   Going further than prediciton by explaining what actions cna be done to produice a certain outcome, for example, the best way to run for a shorter person, that fatest way to get from a to b and fraud prevention
 
-  Generative AI:
-  focuses on producing new various types of content, such as code, articles, images, and more
-
-  Cognitive AI:
+  Generative AI/Cognitive AI::
   ... TBD
 
   Reactive AI
+  AI that does not store memory and doesnt learn from past eperinces and only prevoide output base don current inputs for example email spam filters and a chess playing AI
 
   Limited memory AI
+  From my udnerstansing most AI cna fit into this, creating decisions based off of past experincesl ernign from htorical data to improve perfomance
 
   Theory of mind AI
+  Theory of mind AI is to understand the "theory of mind" of a human, for example understansing human emotions and beliefs creating outptus base don the input humans emoions
 
   Self-aware AI
-
+  AI that is self aware and has itrs own conciousness wiht a capbility of leanring by itself wihtout humn interventions 
   Narrow AI
 
-  General AI
-
   
+---
+traditonal AI vs generative AI
 
+Traditional AI (pre 1990s)
+Traditonal AI was not in the sense AI that can generate information it didn't create content. It classified, scored, predicted and recommended, it was more of a feedbacl loop system, where data (help in a repository) would be apsse dinto an analytics platform (the model) then into the applications. The decisions would be made in the analytics platform and passe dinot the applications. However this is not AI yet, to amke this AI we would need ot provide a feedback loop tot ell the analytics platfomr if decsison were correct or not in whihc it would refine itself autonomously
 
+Generative AI (Today)
 
 
 
