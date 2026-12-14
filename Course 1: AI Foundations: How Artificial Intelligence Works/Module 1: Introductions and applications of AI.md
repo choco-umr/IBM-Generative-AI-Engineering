@@ -98,6 +98,13 @@ practise Quiz: Introduction to AI
 Score:
 <img width="850" height="1037" alt="image" src="https://github.com/user-attachments/assets/4efe34f7-11a6-4b1c-9f46-d4dca7c8ebe6" />
 
+---
+What is a chatbot and how doe sit work?
+A chatbot is a LLm that takes in a user query, this could be voice or text, it will  then take that data and send it over to the cloud provider where it then converts that data into compute readable data using NLP, once converted it will then utilsing AI algorithms to speak to a system databse and check wether then user query is fullfillable then a repsosne is given
+
+how does a chatbot work?
+<img width="646" height="439" alt="image" src="https://github.com/user-attachments/assets/0c1ea459-c7a2-461b-8589-6b1bc0557776" />
+
 
 
 
