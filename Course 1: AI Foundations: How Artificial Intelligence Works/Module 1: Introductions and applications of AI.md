@@ -92,6 +92,11 @@ Generative AI (Today)
 Generative AI on the other hand uses Large language models trained of huge amounts of data for general human text output (costing billions) and then a company would take that mdoel and fintune and prompt it on its won intrnal data in whihc it would amke decisions for the application.
 <img width="372" height="723" alt="image" src="https://github.com/user-attachments/assets/e6e7b3ef-7fe3-4db2-b19b-16b2f41bdb39" />
 
+---
+practise Quiz: Introduction to AI
+
+Score:
+<img width="850" height="1037" alt="image" src="https://github.com/user-attachments/assets/4efe34f7-11a6-4b1c-9f46-d4dca7c8ebe6" />
 
 
 
