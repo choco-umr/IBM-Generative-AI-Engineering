@@ -103,7 +103,8 @@ What is a chatbot and how doe sit work?
 A chatbot is a LLm that takes in a user query, this could be voice or text, it will  then take that data and send it over to the cloud provider where it then converts that data into compute readable data using NLP, once converted it will then utilsing AI algorithms to speak to a system databse and check wether then user query is fullfillable then a repsosne is given
 
 how does a chatbot work?
-<img width="646" height="439" alt="image" src="https://github.com/user-attachments/assets/0c1ea459-c7a2-461b-8589-6b1bc0557776" />
+<img width="732" height="442" alt="image" src="https://github.com/user-attachments/assets/f33e341b-d6e4-49b1-9970-8a4b2716bc29" />
+
 
 
 
