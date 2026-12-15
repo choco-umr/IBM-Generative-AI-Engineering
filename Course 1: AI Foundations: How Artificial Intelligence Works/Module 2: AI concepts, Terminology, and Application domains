@@ -40,3 +40,13 @@ Process data through multiple layers through complex computation
 
 3rd layer - Ouput layer
 Converts procesed data into output format, producing the results
+
+---
+
+Machine Learning
+Machine learning produces trained model as its core artifact for either clssification or prediction
+
+Machine learning fits a model to data by adjusting its parameters to reduce prediction error, it doesnt necessarily utilise
+trditional logic to find pattersn, for example beats per min + bmi equals result) you give it data plus the correct answers, 
+and it works out the rules itself.
+
