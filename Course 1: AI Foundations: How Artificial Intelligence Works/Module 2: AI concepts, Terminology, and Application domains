@@ -44,9 +44,20 @@ Converts procesed data into output format, producing the results
 ---
 
 Machine Learning
-Machine learning produces trained model as its core artifact for either clssification or prediction
+Machine learning produces trained model as its core artifact for either clssification or prediction in which it utilises algorithms to learn patterns from data and make decisions independtly based on this learning without 
+being expilcity programmed, trained on large datasets.
 
 Machine learning fits a model to data by adjusting its parameters to reduce prediction error, it doesnt necessarily utilise
 trditional logic to find pattersn, for example beats per min + bmi equals result) you give it data plus the correct answers, 
 and it works out the rules itself.
 
+Supervised learning
+ML model with is trained on data which is human labelled for example labelling a bird dataset with bird then askng tog uess fi an animal is a bird
+
+Unsupervised learning
+ML where the data is not labelled and the ML models learns pattrns by itself.
+
+Reinforcement Learning:
+ML where you provide the ML model with a set of rules and constraints to acheve a goal including the state, the desire goal, allowed actions
+and constraints, in which it finds the goal by testng different combinations fo allowed actions and is rewarded  or punished if
+the decision was a good one.
