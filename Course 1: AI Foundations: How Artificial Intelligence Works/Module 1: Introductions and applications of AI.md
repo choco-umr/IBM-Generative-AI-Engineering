@@ -40,7 +40,7 @@ Artifical intellegnce vs Human Intellegence vs augmented intellegence
   Augmented
   When AI and humans work together
 
-  Strenght matrix
+  Strength matrix
   Humans are able to process information on an emtional level whereas AI focuses on calculations. Humans also harness creativity whereas AI uses part of large data to mix in design, however AI is alot faster and alot more accurate at calulations and odesnt get bored for reptivite tasks.
   <img width="457" height="468" alt="image" src="https://github.com/user-attachments/assets/06ae0f0a-44c4-410c-a047-050b488e6508" />
 
@@ -99,12 +99,15 @@ Score:
 <img width="850" height="1037" alt="image" src="https://github.com/user-attachments/assets/4efe34f7-11a6-4b1c-9f46-d4dca7c8ebe6" />
 
 ---
-What is a chatbot and how doe sit work?
-A chatbot is a LLm that takes in a user query, this could be voice or text, it will  then take that data and send it over to the cloud provider where it then converts that data into compute readable data using NLP, once converted it will then utilsing AI algorithms to speak to a system databse and check wether then user query is fullfillable then a repsosne is given
+What is a chatbot and how does it work?
+A AI chatbot is a LLM that takes in a user query, this could be voice or text, it will  then take that data and send it over to the cloud provider where it then converts that data into compute readable data using NLP, once converted it will then utilsing AI algorithms to speak to a system databse and check wether then user query is fullfillable then a repsosne is given
 
 how does a chatbot work?
 <img width="732" height="442" alt="image" src="https://github.com/user-attachments/assets/f33e341b-d6e4-49b1-9970-8a4b2716bc29" />
 
+
+Moudule 1 Summary Final grade
+<img width="910" height="993" alt="image" src="https://github.com/user-attachments/assets/f3df25a1-c2ce-4029-9ede-9f219f928a15" />
 
 
 
