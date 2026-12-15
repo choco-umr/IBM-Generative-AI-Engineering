@@ -1,1 +1,42 @@
+Cognitive computing
+what is cognitive comuting
+Cognitive  Thinking, reasoning and problem solving and cognitive ocmputing aims to minimc thes human processes which is a 
+branch within AI to create active partners and not just completing tasks, they aim to grasp your needs, anticipate questions 
+and understand you
 
+Core elements of cognitive computing
+1.Perception
+The base of cognitive computing which interprets and understands the environment by gathering data from various sources
+2.Learning
+Using ML algiorthms to indeitfy complex relationships from the data
+3.Reasoning
+Making accurate decisions and predictions based on data analytics.
+
+---
+
+Terminolgies and related concepts of AI
+
+Artifical intellegence (AI):
+Artifical intellegence is a branch of computer science that focuse son creating systems that complete tasks that typically 
+require human intellegence, such as:1. planning, 2. learning, 3. reasoning, 4. Problem solving, 5. creativty and social intellegnce.. 
+
+Machine learning (ML)
+ML is a subset of AI thart utilises algorithms to learn patterns from data and make decisions independtly based on this learning without 
+being expilcity programmed, trained on large datasets.
+
+Deep learning (DL)
+DL is a subset of ML that mimics the human brain through layered neural networks know as deep neural networks to analyse complex data 
+and simlaute humand decision making
+
+Neural networks
+Neural networks within DL is inspired by the human brains neural strcture. Neural networks are composed of interconnected nodes
+or neurons with three (3) main layers.
+
+1st layer - Input layer
+receives data
+
+2nd Layer - hidden layers
+Process data through multiple layers through complex computation
+
+3rd layer - Ouput layer
+Converts procesed data into output format, producing the results
