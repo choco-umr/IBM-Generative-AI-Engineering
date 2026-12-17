@@ -47,6 +47,11 @@ Machine Learning
 Machine learning produces trained model as its core artifact for either clssification or prediction in which it utilises algorithms to learn patterns from data and make decisions independtly based on this learning without 
 being expilcity programmed, trained on large datasets.
 
+Three main training techniques for ML:
+Supervised learning
+Unsupervised learning
+Refinrocement learning
+
 Machine learning fits a model to data by adjusting its parameters to reduce prediction error, it doesnt necessarily utilise
 trditional logic to find pattersn, for example beats per min + bmi equals result) you give it data plus the correct answers, 
 and it works out the rules itself.
@@ -64,5 +69,42 @@ the decision was a good one.
 
 
 ---
-Machine learning: Techqniues and training
+Machine learning: Techniques and training
+
+Types of SUPERVISED learning;
+
+Regression
+Technique used ot predict CONTINUOS numerical values by lenring their relaitonships. For example overall house size and the
+house price.
+
+Neural network
+As menitoned before
+
+Classification
+Classification predicts the class of the input data based on features/given data points, for example Classes 
+results into sepcific options such as True or False and Man or woman based on class labels including, height, weight etc.
+
+Tyoes of classification algorthims
+  Decision trees
+  Support vector machines
+  Random forest
+  Logistic regression
+
+Whatis models training in ML
+Model traninng is the process of providing datasets to a algoriothm for it to adjust its paramters based on the statistical patterns
+in idnetified which provided the least error.
+
+Datasets are split into:
+Training set
+Used to train the algorithm
+
+Validations set 
+helps validates results and adjust algorithms parameters
+
+Test set
+Unsen data provided to the model to asses themdoels performance
+
+
+
+
 
