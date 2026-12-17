@@ -132,3 +132,35 @@ loss.
 
 Backwards propogation
 The calculated error is sent back through the NN layers to adjust internal papramters to reduce future errors
+
+Types of NN:
+Perceptron NN:
+Each neuron takes in input values multiplied by its relevant weight that indicates its relevant imporotance and sums it up 
+to check against the bias thershold, passed it into an activation function which provides a result, activated or no activated 0, 1.
+
+Feed-forward NN:
+
+Deep feed-forward NN
+
+Modular NN:
+
+Convolutional NN:
+
+Recurrent NN:
+
+---
+
+Machine Learning vs Deep learning
+TBC..
+DL is a subset of ML
+  AI > ML > NN > DL
+
+ML: a human designs the features, and the model learns from them
+DL: the neural network learns the features itself from raw data (pixels, text, audio)
+
+Rule of thumb
+Tabular data  try gradient-boosted trees first
+Images/text/audio → deep learning
+
+---
+
