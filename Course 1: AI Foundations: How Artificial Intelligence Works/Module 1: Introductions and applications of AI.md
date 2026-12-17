@@ -56,7 +56,7 @@ Grade for Foundations and generative AI:
 Different types of AI
 
   Diagnostic/descriptive AI
-  ... TBD
+  Descriptive AI summarises what happened in historical data, and diagnostic AI digs into why it happened
   
   Preditive AI
   As the name says, it predicts future events base don historical data for example, betting reulsts, market trends and investment opportunities (crypto)
