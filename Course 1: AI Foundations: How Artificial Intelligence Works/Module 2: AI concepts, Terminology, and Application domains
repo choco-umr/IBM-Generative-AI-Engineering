@@ -77,9 +77,6 @@ Regression
 Technique used ot predict CONTINUOS numerical values by lenring their relaitonships. For example overall house size and the
 house price.
 
-Neural network
-As menitoned before
-
 Classification
 Classification predicts the class of the input data based on features/given data points, for example Classes 
 results into sepcific options such as True or False and Man or woman based on class labels including, height, weight etc.
@@ -103,8 +100,35 @@ helps validates results and adjust algorithms parameters
 
 Test set
 Unsen data provided to the model to asses themdoels performance
+---
+Deep learning
+Deep learning layers algorithms to create a neural network (replication of human brain structure)
 
+Interconected nodes
+The NN consistens of Interconnected notes that tak ein incoming data and learnig to make decisions over time, the more
+data provided the more it learns
 
+Layers
+NN consist of one input layer and one output layer, wiht one or more hidden layers
 
+Input layer:
+Receives the data, for exmaple an image (its pixel values)
 
+Hidden layers
+Each hiden layer applys an activation function for learning complex patterns. As more hidden layers are added the network
+becomes deeper.
 
+  Activation functions
+  Mathematical functions that allow the network to learn complex patterns
+
+Output layer
+Produces the result after procesing
+
+Neural network training:
+
+Forward propagation
+Data passes through the NN layers and prouces an ouptu, and then this output is compared to the actual answert o compare the
+loss.
+
+Backwards propogation
+The calculated error is sent back through the NN layers to adjust internal papramters to reduce future errors
